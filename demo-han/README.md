@@ -1,48 +1,54 @@
-# Campus 2030 — HAN-demoles
+# Leren mét AI — HAN-demoles
 
-Een zelfstandige variant van de AI Onderzoeksacademie voor een demonstratie aan het CvB en de medezeggenschapsraad. De bestaande leerroute blijft ongewijzigd.
+Een les van 60 minuten voor CvB en medezeggenschapsraad, met behoud van de bestaande visuele vormgeving. Leidend: **Beleidsvoorstel AI in het hbo – advies aan OCW, versie 3.5, 7 december 2026** (studenten minor Circulaire Economie, HAN). Versie 3.2 is niet leidend. Het aangeleverde document is niet als bestand naar deze openbare repository gekopieerd.
 
-## Openen
+## Gebruik
 
-Open `demo-han/index.html` in een moderne browser, of serveer de repository met een statische webserver. Er zijn geen dependencies, buildstap, accounts of API-sleutels nodig. Na publicatie van deze map op de bestaande GitHub Pages-site is het pad `/ai-onderzoeksacademie/demo-han/`. Een branch of pull request maakt dit Pages-pad niet automatisch beschikbaar.
+Open `demo-han/index.html` in een moderne browser, of gebruik een statische server. Geen dependencies, buildstap, account of API-sleutel nodig. De bestaande academie blijft onaangeraakt. De variant is bereikbaar onder `/ai-onderzoeksacademie/demo-han/` zodra de branch is samengevoegd en de GitHub Pages-build klaar is; een PR publiceert niet automatisch.
 
-## Les van 60 minuten
+Werk in groepen van 3–4. Nodig: één groepsapparaat, een projectiescherm en individuele apparaten of papier voor de individuele opdracht. Regel vooraf een inleverroute. Een externe instellingsgoedgekeurde AI-tool mag in de bouwfase worden gebruikt; zonder tool is een expliciet gemarkeerde vaste bouwsuggestie beschikbaar.
 
-| Minuten | Onderdeel | Resultaat |
+## Les en beleidsbasis
+
+| Tijd | Ervaring | Aanbeveling versie 3.5 |
 | --- | --- | --- |
-| 0–8 | Fraai AI-advies en klassikale discussie | Eerste oordeel en bewijsbehoefte |
-| 8–16 | Theorie en controle | Aannames, bronnen, haalbaarheid, effectiviteit en AI-toetsing |
-| 16–21 | Eerst eigen ideeën, dan groepskeuze | Eigen projectvraag en rollen |
-| 21–38 | Project, AI-kritiek en budgetwijziging | Gecontroleerde en bijgestelde keuze |
-| 38–46 | Advieskaart en peerfeedback | Downloadbaar groepsadvies |
-| 46–55 | Individuele toets zonder AI | Downloadbare individuele antwoorden |
-| 55–60 | Onderwijsgesprek | Voorstel voor een pilot |
+| 0–8 | Fraai, inhoudelijk voorzichtig AI-duurzaamheidsadvies; discussie over het diploma | §3.1, §3.6, §3.8: beroepshandelen en afzonderlijke product-/bekwaamheidslijn |
+| 8–16 | Basis in eigen tempo, antwoordafhankelijke feedback, hint en uitleg aan buur | §3.2–3.3, §3.5: kennis als fundament, begripsvorming en tutor met vangrails |
+| 16–21 | Ieder bedenkt een project; groep kiest beroepshandeling en werkveldvaardigheid | §3.1, §3.6: drie vaardigheidslagen, eigen projecten |
+| 21–38 | Briefing zonder AI, AI gericht laten ontwerpen, speelbaar prototype bouwen | §3.4, §3.6–3.7, Bijlage B: spel, regie, ontwikkelen en docentcoach |
+| 38–46 | Andere groep speelt, makers observeren, product verbeteren | §3.5–3.8, Bijlage B: samenwerking, red team en productvalidatie |
+| 46–55 | Zelf een gewijzigde instructie uitvoeren; keuzes en beoordeling verantwoorden | §3.8–3.9, §4.2–4.3: wijzigingsverzoek, gelijke toegang, oefenroutes en AI-controlelaag |
+| 55–60 | Pilotbesluit met middelen en evaluatiemoment | §4.2–4.6, hoofdstuk 5: toegang, docenttijd en evalueren vóór opschalen |
 
-De complete begeleidershandleiding, bronkaarten, rubric en antwoordindicaties staan in de pagina. Bij drie of vier deelnemers per groep: één gedeeld apparaat voor het project, eigen apparaten of papier voor de individuele toets. Kies vooraf een inleverroute via de eigen onderwijsomgeving. De website verzendt geen inzendingen.
+Het eindproduct is een **speelbare beroepsgerichte beslissimulatie**, met twee handelingen, een hint en inhoudelijke feedback. Het gaat verder dan een adviesrapport. De bouwer gebruikt de eigen groepsinhoud; het groepsdossier bevat ook briefing, AI-verantwoording, gebruikstest en verbetering. De simulatie is als zelfstandig HTML-bestand te downloaden en zonder account of netwerk te spelen.
 
-## AI en spel
+De individuele vragen passen aanbevelingen toe op het eigen prototype. Ze vragen om een aangepaste instructie bij beperkte AI-toegang, een concrete oefenstap, regie over AI, bewijs en aannames, de twee beoordelingslijnen en de voorgestelde AI-controlelaag. Geen toets op auteursnamen of reproductie van beleidszinnen.
 
-Een toegestane externe AI-tool is optioneel. De pagina genereert een kopieerbare prompt met het eigen voorstel en de fictieve bronkaarten. Er is geen ingebouwde chatbot. De expliciet gelabelde vaste oefenreactie biedt een alternatief zonder AI-toegang. Die reactie bevat bruikbare vragen én een onvoldoende afgewogen suggestie die deelnemers moeten controleren.
+## Twee beoordelingslijnen
 
-Spelmechanismen: een missie met budget en termijn, een eigen projectkeuze, een gebeurteniskaart en drie inhoudelijke zelfcontroles. Geen automatische kwaliteitsbeoordeling of ranglijst op beloofde besparing. Eigen projectideeën zijn welkom; deelnemers markeren onbekende kosten of effecten en formuleren hoe ze die gaan onderzoeken. De rekenbank toetst alleen ingevulde getallen aan casusvoorwaarden.
+- **Productniveau:** oefent de activiteit de beroepshandeling; klopt de feedback; is het product getest en verbeterd?
+- **Eigen beheersing:** kan ieder zelf aanpassen, keuzes uitleggen, aannames herkennen en toetsing verantwoorden?
 
-## Onderbouwing en grenzen
+Een uitstekend product compenseert geen onvoldoende eigen beheersing. Er is geen automatisch compensatiegemiddelde, AI-cijfer of formele slaagbeslissing. De docent combineert product, procesobservaties en individuele uitwerking. Dit uur biedt formatieve aanwijzingen, geen volledig programmatisch toetsprogramma. De handleiding bevat antwoordindicaties.
 
-Het ontwerp gebruikt de gelezen War Room-samenvattingen als projectcontext: human in the lead, begeleid projectonderwijs, eigen kennis, AI als ondersteuning en individueel aantoonbare beheersing. De oorspronkelijke documenten en wetenschappelijke bronnen zijn voor deze bouw niet integraal gecontroleerd. De variant claimt geen bewezen leerwinst. De rubric en pilotnorm zijn ontwerpvoorstellen, geen formeel HAN-beoordelingsbeleid.
+## Bron en afbakening
 
-Alle campusdata en bronkaarten zijn fictief. Het thema is elektriciteitsbesparing; er wordt geen volledige levenscyclusanalyse of CO₂-claim berekend. 34.000 / 200.000 = 17%; bij de individuele nieuwe situatie is 34.000 / 250.000 = 13,6% en het doel 37.500 kWh per jaar. Verwachte jaarbesparing blijft een raming.
+De relevante aanbevelingen in hoofdstukken 3–6 en Bijlage B van versie 3.5 zijn gelezen. De oorspronkelijke wetenschappelijke studies zijn voor deze bouw niet opnieuw geverifieerd. De demo parafraseert aanbevelingen als beleidsvoorstellen en herhaalt geen onderzoekspercentages, juridische deadlines of gegarandeerde leerwinsten als vastgestelde feiten. De opbouw, casus en bouwer zijn eigen ontwerpkeuzes voor een pilot.
+
+Versie 3.5 legt extra nadruk op concrete beroepshandelingen en werkveldvaardigheden, actuele AI voor alle studenten, flexibele oefenroutes en zelfstandig aantoonbare beheersing. Die punten zijn verwerkt. Een openbare statische site realiseert geen beveiligde AI-omgeving, publieke modelvoorziening, leermomenten op individueel gekozen toetsdata of gevalideerde AI-controlelaag. De hints en feedback gebruiken vaste regels. Vraag 4 behandelt de controlelaag als voorgesteld systeem, niet als bestaande functionaliteit.
 
 ## Gegevens en toegankelijkheid
 
-- Geen netwerkverzoeken, externe scripts, tracking of AI-API's vanuit de demopagina.
-- Browseropslag onder `han-campus2030-demo-v1`, gescheiden van de bestaande academie. Bij opslagproblemen verschijnt een exportadvies.
-- Groepsadvies, individuele antwoorden en terugblik hebben afzonderlijke tekstexports. Printen gebruikt alleen het geselecteerde rapport. Export is geen inzending.
-- Gebruik groepsnamen en deelnemerscodes; persoonsgegevens zijn niet nodig. Op een gedeeld apparaat kunnen latere gebruikers de lokale antwoorden zien. Wis demo-antwoorden na export.
-- Semantische labels, toetsenbordnavigatie, zichtbare focus, skiplink, verminderde animatie, responsieve tabellen en een pauzeerbare timer. De docent bepaalt tempo en toegankelijke toetsvoorzieningen.
-- De pagina kan AI-gebruik niet blokkeren, identiteit niet verifiëren en geen fraude vaststellen. Beoordeling en toezicht blijven bij de docent. Antwoordindicaties zijn beschikbaar als begeleidersmateriaal; deze site is geen beveiligde examenomgeving.
+Geen externe scripts, tracking, AI-API's of netwerkverzoeken vanuit de pagina. Invoer staat uitsluitend in browseropslag onder `han-leren-met-ai-policy35-v1`. Oude demo-antwoorden en de bestaande academie blijven gescheiden. Geef geen persoonsgegevens op; gebruik groepsnamen en deelnemerscodes. Op een gedeeld apparaat kunnen volgende gebruikers de antwoorden zien. Exporteer en wis waar nodig.
 
-## Controleren
+Afzonderlijke tekstexports voor groepsdossier, individuele uitwerking en pilotbesluit. De HTML-export bevat alleen de speelkaart, niet de individuele antwoorden. Afdrukken gebruikt alleen het geselecteerde rapport. Downloaden is geen centrale inzending en er is geen live groepssynchronisatie.
 
-`node tests/campus2030.test.cjs` voert dependencyvrije gedragscontroles uit op de daadwerkelijke inline-appcode met een minimale DOM-testomgeving. De controles omvatten rekenregels, budgetwijziging, opslagherstel, timer, routefallback, quizfeedback, rapportisolatie en tekstveilige uitvoer. Dit is geen vervanging van een echte browsercontrole.
+Semantische labels, zichtbare focus, skiplink, vrije navigatie, pauzeerbare timer, responsieve tabellen en verminderde animatie zijn behouden. Bied papier en extra oefening waar nodig. De site kan AI-gebruik niet blokkeren, identiteit niet controleren of een examen afschermen.
 
-Handmatig: doorloop de fasen; voer een advies in; open de kaart; herlaad; controleer behoud van invoer; download beide rapporttypen; print een rapport; controleer mobiel en toetsenbord. Probeer ook geblokkeerde browseropslag en de handmatige promptkopie.
+## Controle
+
+`node --test tests/campus2030.test.cjs`
+
+Dependencyvrije gedragstests op de daadwerkelijke inline-appcode met een minimale DOM-testomgeving: 60 minuten, routefallback, oorspronkelijke CSS, inhoudsvereisten voor het prototype, eerst redeneren dan feedback, opslagherstel en scheiding van versies, tekstveilige weergave en HTML-export, gescheiden rapporten, geblokkeerde opslag, timer, beleidsgebonden prompt en compilatie van het geëxporteerde spel.
+
+De tests zijn geen echte browsercontrole. Handmatig nog controleren: volledige lesdoorloop, mobiel, toetsenbord, download/print en de zelfstandige HTML-kaart met echte deelnemers. Meet in een pilot bruikbaarheid en leerwinst afzonderlijk.
